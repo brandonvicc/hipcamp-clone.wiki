@@ -7,3 +7,11 @@
 # 1. Spots
 * User has ability to create a spot.
 * If user owns the spot they have to ability to delete the spot
+* If user owns the spot they can up date spot.
+* Users can view a specific spot.
+
+# 2. Bookings
+* Logged Users can book available.
+* Logged Users can cancel appointments
+* Logged Users can review their booked appointments
+*
