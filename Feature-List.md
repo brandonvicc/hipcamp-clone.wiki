@@ -14,4 +14,11 @@
 * Logged Users can book available.
 * Logged Users can cancel appointments
 * Logged Users can review their booked appointments
-*
+* Logged Users can update their appointments
+
+# 3. Reviews
+* Logged in Users can leave reviews
+* Logged in Users can update their own reviews
+* Logged in Users can delete their own reviews
+
+
