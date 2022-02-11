@@ -2,7 +2,7 @@
 * User has ability to sign up.
 * User has the ability to Log In.
 * User can do certain features after logging in.
-* Guest User can still view questions and answers.
+* Guest User can still view posted campsites.
 
 # 1. Spots
 * User has ability to create a spot.
@@ -12,13 +12,5 @@
 
 # 2. Bookings
 * Logged Users can book available.
-* Logged Users can cancel appointments
 * Logged Users can review their booked appointments
-* Logged Users can update their appointments
-
-# 3. Reviews
-* Logged in Users can leave reviews
-* Logged in Users can update their own reviews
-* Logged in Users can delete their own reviews
-
 
